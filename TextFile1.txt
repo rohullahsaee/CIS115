@@ -1,0 +1,14 @@
+start
+    input hoursWorked
+    input payRate
+    input taxRate
+
+    grossPay = hoursWorked * payRate
+    taxAmount = grossPay * taxRate
+    netPay = grossPay - taxAmount
+
+    output netPay
+stop
+
+
+
